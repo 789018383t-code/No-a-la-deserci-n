@@ -1,0 +1,101 @@
+body {
+    font-family: Arial;
+    line-height: 1.6;
+}
+
+h1 {
+    color: darkblue;
+    background: linear-gradient(to right, lightblue, white);
+}
+
+a {
+    text-decoration: none;
+    color: darkblue;
+    transition: 0.5s;
+}
+
+a:hover {
+    color: red;
+    transform: scale(1.1);
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    padding: 8px;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.tarjeta {
+    background-color: lightblue;
+    padding: 15px;
+    width: 200px;
+    transition: 0.5s;
+    animation: aparecer 2s;
+}
+
+.tarjeta:hover {
+    transform: scale(1.1);
+    box-shadow: 5px 5px 10px gray;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.mascara {
+    mask-image: radial-gradient(ellipse, black 65%, transparent 100%);
+}
+
+.opacidad {
+    opacity: 0.8;
+    transition: 0.5s;
+}
+
+.opacidad:hover {
+    opacity: 1;
+}
+
+.tooltip {
+    position: relative;
+    color: blue;
+}
+
+.tooltip span {
+    visibility: hidden;
+    position: absolute;
+    background-color: black;
+    color: white;
+    padding: 5px;
+}
+
+.tooltip:hover span {
+    visibility: visible;
+}
+
+input[type="radio"]:checked + label {
+    background-color: lightblue;
+}
+
+form {
+    background-color: lightblue;
+    padding: 20px;
+}
+
+input, textarea {
+    padding: 8px;
+}

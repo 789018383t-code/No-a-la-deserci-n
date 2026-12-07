@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Contacto</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body bgcolor="white" align="center">
+
+    <h1>Comparte tu opinión</h1>
+
+    <p>Queremos conocer tu opinión sobre la deserción escolar en el CETIS 128.</p>
+
+    <form id="formulario">
+
+        <label>Nombre:</label>
+        <input type="text" id="nombre" required>
+
+        <br><br>
+
+        <label>Semestre:</label>
+        <input type="number" id="semestre" required>
+
+        <br><br>
+
+        <label>Tu opinión:</label>
+
+        <br><br>
+
+        <textarea id="opinion" rows="5" cols="35" required></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Enviar">
+
+        <input type="reset" value="Limpiar">
+
+    </form>
+
+    <p id="resultado"></p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
